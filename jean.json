@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "setup": "pnpm install && pnpm build",
+    "teardown": null,
+    "run": "pnpm dev"
+  },
+  "ports": [
+    {
+      "port": 4322,
+      "label": "Dev Server",
+      "host": "test"
+    }
+  ]
+}
